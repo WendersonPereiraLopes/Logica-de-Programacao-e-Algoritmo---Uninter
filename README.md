@@ -253,7 +253,9 @@ python3 nome_arquivo.py
 
 ---
 **Autor:** Wenderson Pereira Lopes 
+
 **Curso:** Bacharelado em Engenharia de Software
+
 **RU:** 3277863
 
 
